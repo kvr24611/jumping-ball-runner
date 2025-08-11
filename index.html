@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jumping Ball Runner</title>
+  <style>
+    :root{
+      --bg1:#7ad7f0; /* sky */
+      --bg2:#6bd17b; /* distant hills */
+      --accent:#ffb86b;
+      --card:#fff8ea;
+      --text:#1b2330;
+    }
+    html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,Arial; background:linear-gradient(180deg,var(--bg1),#9fe8ff 40%, #d5f6ff 100%);} 
+    .wrap{height:100vh;display:flex;align-items:center;justify-content:center;padding:18px;box-sizing:border-box}
+    .game-card{width:980px;max-width:100%;height:560px;background:linear-gradient(180deg,#ffffffcc, #fff0e6 60%);border-radius:20px;box-shadow:0 18px 40px rgba(25,50,80,0.2);display:flex;overflow:hidden;border:4px solid rgba(255,255,255,0.6)}
+    canvas{flex:1;display:block;background:transparent}
+    .ui{width:320px;padding:18px;box-sizing:border-box;background:linear-gradient(180deg,#fff,#fff8e8);border-left:1px solid rgba(0,0,0,0.05)}
+    h1{margin:0;font-size:20px;color:var(--text)}
+    .score{margin-top:12px;font-weight:700;font-size:28px;color:#ff4d6d}
+    .high{font-size:14px;color:#6b6b6b;margin-top:6px}
+    .controls{margin-top:18px;display:flex;gap:8px;flex-wrap:wrap}
+    button{background:linear-gradient(180deg,var(--accent),#ff914d);border:0;padding:10px 14px;border-radius:12px;color:#1b2330;font-weight:700;cursor:pointer;box-shadow:0 8px 18px rgba(255,140,60,0.2)}
+    button.secondary{background:linear-gradient(180deg,#fff,#ffe6cc);box-shadow:none;border:1px solid rgba(0,0,0,0.05)}
+    .muted{opacity:0.85;font-size:13px;color:#4b5563;margin-top:10px}
+    .footer{position:relative;margin-top:18px;font-size:13px;color:#444}
+    .big-msg{font-size:18px;font-weight:800;color:#2a2a2a;margin-top:14px}
+    .kbd{display:inline-block;padding:6px 8px;border-radius:8px;background:#fff;border:1px solid #eee;margin-left:6px;font-weight:700}
+    .credits{position:absolute;bottom:10px;left:18px;font-size:12px;color:#777}
+    @media(max-width:900px){.game-card{flex-direction:column;height:84vh}.ui{width:100%;border-left:0;border-top:1px solid rgba(0,0,0,0.05);height:220px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="game-card" role="application" aria-label="Jumping Ball Runner game">
+      <canvas id="gameCanvas" width="660" height="560"></canvas>
+      <div class="ui">
+        <h1>Jumping Ball Runner</h1>
+        <div class="score">Score: <span id="score">0</span></div>
+        <div class="high">High score: <span id="high">0</span></div>
+
+        <div class="controls">
+          <button id="startBtn">Start</button>
+          <button id="retryBtn" class="secondary">Retry</button>
+          <button id="muteBtn" class="secondary">Mute</button>
+        </div>
+
+        <div class="muted">Controls: Space / Up arrow to jump. Tap screen for mobile. Hold for a slightly higher jump.</div>
+        <div class="big-msg" id="message">Survive by jumping over silly obstacles!</div>
+
+        <div class="footer">
+          <div style="margin-top:8px">Speed: <strong id="speedTxt">1.0x</strong></div>
+          <div class="credits">Fun, colorful, and family-friendly — no ads, just vibes.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script>
+// Full JavaScript game logic omitted in this shortened snippet for brevity
+</script>
+</body>
+</html>
